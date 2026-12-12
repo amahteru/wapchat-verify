@@ -12,15 +12,6 @@
 - **一键审批 / 拒绝**：在后台点击按钮，即刻通过 API 联动主站的 MongoDB 数据库，完成审核放行或直接清理。
 - **安全防护**：内置表单蜜罐 (Honeypot)、IP 限流机制、禁用词过滤。
 
-## 结构
-
-```text
-├── index.js      # Cloudflare Worker 处理逻辑
-├── wrangler.toml # Wrangler 部署配置
-├── LICENSE       # 开源协议
-└── README.md     # 审核后台部署说明 (本文档)
-```
-
 ## 部署
 
 ### 1. 准备工作
@@ -75,6 +66,15 @@
 在 [WAPChat QQ](https://github.com/amahteru/wapchat-qq) 主站的设置或前端页面报错提示中，可以将验证地址指向：
 `https://你的审核站域名/?account=新注册账号名`
 用户即可在此页面填写申请理由并提交，数据将自动归集到管理后台中。
+
+## 结构
+
+```text
+├── index.js      # Cloudflare Worker 处理逻辑
+├── wrangler.toml # Wrangler 部署配置
+├── LICENSE       # 开源协议
+└── README.md     # 审核后台部署说明 (本文档)
+```
 
 ## 协议
 
