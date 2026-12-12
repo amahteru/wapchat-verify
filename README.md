@@ -1,6 +1,6 @@
-# WapChat Verify
+# WAPChat Verify
 
-这是一个基于 Cloudflare Workers + KV 数据库构建的独立验证与审核后台，作为 [WapChat QQ](https://github.com/amahteru/wapchat-qq) (主站) 的配套设施使用。
+这是一个基于 Cloudflare Workers + KV 数据库构建的独立验证与审核后台，作为 [WAPChat QQ](https://github.com/amahteru/wapchat-qq) (主站) 的配套设施使用。
 
 ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare-Workers-F38020?logo=cloudflare&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-JavaScript-339933?logo=nodedotjs&logoColor=white)
@@ -25,7 +25,7 @@
 
 ### 1. 准备工作
 
-确保你已经注册了 [Cloudflare](https://dash.cloudflare.com/) 账号，并已经部署好了 [WapChat QQ](https://github.com/amahteru/wapchat-qq) 主站。
+确保你已经注册了 [Cloudflare](https://dash.cloudflare.com/) 账号，并已经部署好了 [WAPChat QQ](https://github.com/amahteru/wapchat-qq) 主站。
 
 ### 2. 创建 KV 数据库
 
@@ -72,7 +72,7 @@
 
 ### 引导用户验证
 
-在 [WapChat QQ](https://github.com/amahteru/wapchat-qq) 主站的设置或前端页面报错提示中，可以将验证地址指向：
+在 [WAPChat QQ](https://github.com/amahteru/wapchat-qq) 主站的设置或前端页面报错提示中，可以将验证地址指向：
 `https://你的审核站域名/?account=新注册账号名`
 用户即可在此页面填写申请理由并提交，数据将自动归集到管理后台中。
 
